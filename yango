@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>YANGO</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>YANGO</h1>
+        <h2>Mbao</h2>
+    </header>
+    <main>
+        <div class="services">
+          <div><img src="photo(7).jpeg" alt="Livraison"><p></p></div>
+          <div><img src="photo(8).jpeg" alt="Food"><p></p></div>
+          <div><img src="photo(9).jpeg" alt="Navigateur"><p></p></div>
+          <div><img src="photo(10).jpeg"alt="Cargo"><p></p></div>
+          <div><img src="photo(11).jpeg" alt="Courses"><p></p></div> 
+        </div>
+        <div class="destination">
+            <ul>
+            <h3>Ou allons nous ?</h3>
+            </ul>
+            <ul>
+                <li>Hopital fann</li>
+                <li>Police National Dieupeul</li>
+                <li>Autoroute Seydina-Limamoulaye</li>
+                <div>
+            </ul>
+        </div>
+        <div>
+        </ul>
+    </main>
+</body>
+</html>
